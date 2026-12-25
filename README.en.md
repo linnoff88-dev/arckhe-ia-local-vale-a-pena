@@ -1,6 +1,6 @@
 # IA Local Vale a Pena? (Is Local AI Worth It?)
 
-[![Is Local AI Worth It? Do the math before you buy the machine](guia/assets/banner-en.jpg)](https://inematds.github.io/ia-local-vale-a-pena/guia/en/)
+[![Is Local AI Worth It? Do the math before you buy the machine](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ You pay for AI every month, and you're thinking about buying a machine to run a 
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/ia-local-vale-a-pena/guia/en/** · Calculator in the browser: **https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
+Full guide: **https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/en/** · Calculator in the browser: **https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 
 ## Ask your AI to do it with you
 
 ```
-Read the repository https://github.com/inematds/ia-local-vale-a-pena (README and vale.py).
+Read the repository https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena (README and vale.py).
 Explain to me in plain language what it calculates and what it doesn't measure. Don't install anything yet.
 After I say yes:
 1. Download the kit into a folder of mine and run the tests.
@@ -47,7 +47,7 @@ This kit helps you decide whether it's worth buying a machine for AI, before you
 
 **And what comes with it:**
 
-- **[Calculator in the browser](https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=en)**: the same math, in Portuguese, English, and Spanish.
+- **[Calculator in the browser](https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=en)**: the same math, in Portuguese, English, and Spanish.
 - **[Price and score table](dados/precos.json)**: four models, five machines, and the hourly rental, with source and date.
 - **Two ready-made examples**: `--perfil sozinho` and `--perfil equipe`.
 - **[Playbook](PLAYBOOK.en.md)**: the step-by-step for building everything from scratch and updating the numbers.
@@ -60,13 +60,13 @@ This kit helps you decide whether it's worth buying a machine for AI, before you
 Only the Python 3.9+ standard library. It doesn't use the internet, doesn't download a model, and doesn't call any AI. Tested on Linux with Python 3.12 (12/24/2026); macOS and Windows were not tested.
 
 ```bash
-git clone https://github.com/inematds/ia-local-vale-a-pena
+git clone https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena
 cd ia-local-vale-a-pena
 python3 -m unittest discover -s testes -p 'teste_*.py'
 python3 vale.py --perfil equipe
 ```
 
-The program's answers in the terminal come out in Portuguese; for English, use the [calculator](https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=en).
+The program's answers in the terminal come out in Portuguese; for English, use the [calculator](https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=en).
 
 | Option | What it's for |
 |---|---|
@@ -111,9 +111,9 @@ On 12/24/2026, without testing machines or models:
 
 ## Goes well with
 
-- [custo-por-resultado](https://github.com/inematds/custo-por-resultado): find out how much each of your tasks costs in Claude Code.
-- [maestro-roteador](https://github.com/inematds/maestro-roteador): pick the right model for each part of the work.
-- [compare-sua-ia-local](https://github.com/inematds/compare-sua-ia-local): measure the answers, time, and memory of local models.
-- [ia-no-bolso](https://github.com/inematds/ia-no-bolso): AI without internet on your phone.
+- [custo-por-resultado](https://github.com/linnoff88-dev/custo-por-resultado): find out how much each of your tasks costs in Claude Code.
+- [maestro-roteador](https://github.com/linnoff88-dev/maestro-roteador): pick the right model for each part of the work.
+- [compare-sua-ia-local](https://github.com/linnoff88-dev/compare-sua-ia-local): measure the answers, time, and memory of local models.
+- [ia-no-bolso](https://github.com/linnoff88-dev/ia-no-bolso): AI without internet on your phone.
 
-A free educational project from [INEMA.CLUB](https://inema.club). License in the `LICENSE` file.
+A free educational project from [ARCKHÉ AI](https://arckhe). License in the `LICENSE` file.

@@ -7,4 +7,4 @@ planob-*/
 .env
 *.codex.log
 logs/
-guia/assets/*.png
+guia/assets/# *.png

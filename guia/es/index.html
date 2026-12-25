@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>¿Vale la pena la IA local? — haz la cuenta antes de comprar la máquina</title>
 <meta name="description" content="¿Opus 5.6 o IA en tu máquina? Compara comprar, usar por internet y combinar las dos opciones, con tus números, antes de gastar.">
 <meta property="og:title" content="Opus 5.6 o IA local: ¿vale la pena comprar la máquina?">
-<meta property="og:description" content="Haz la cuenta con tus números. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/ia-local-vale-a-pena/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/ia-local-vale-a-pena/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/ia-local-vale-a-pena/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/ia-local-vale-a-pena/guia/es/">
+<meta property="og:description" content="Haz la cuenta con tus números. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -286,9 +287,9 @@
   .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
 .c1,.c2,.c3{display:grid;gap:10px;padding:18px}.c1 p,.c3 p{margin:0;padding:11px 14px;border:1px solid var(--line);border-radius:10px}
-.c1-b{display:flex;gap:4px;text-align:center}.c1-b i{font-style:normal;font-weight:800;padding:18px 4px;border:1px solid var(--line);border-radius:10px;min-width:0}.c1-b i.q{background:#FACC15;color:#17171e}.c1-b small{display:block;font-weight:500;font-size:.82rem}
+.c1-b{display:flex;gap:4px;text-align:center}.c1-b i{font-style:normal;font-weight:800;padding:18px 4px;border:1px solid var(--line);border-radius:10px;min-width:0}.c1-b i.q{background:#6C67BD;color:#17171e}.c1-b small{display:block;font-weight:500;font-size:.82rem}
 .c1 .ok,.c3 .ok{border-color:#4ade80}
-.c2 p{margin:0;display:grid;grid-template-columns:84px 1fr 92px;gap:10px;align-items:center}.c2 i{height:22px;border-radius:6px;background:linear-gradient(90deg,#38bdf8 var(--w),transparent var(--w));border:1px solid var(--line)}.c2 .ok i{background:linear-gradient(90deg,#4ade80 var(--w),transparent var(--w))}.c2 b{text-align:right;white-space:nowrap;font-size:.92rem}.c2 .so{grid-template-columns:0 1fr}.c2 em{font-style:normal;font-weight:700}
+.c2 p{margin:0;display:grid;grid-template-columns:84px 1fr 92px;gap:10px;align-items:center}.c2 i{height:22px;border-radius:6px;background:linear-gradient(90deg,#697B93 var(--w),transparent var(--w));border:1px solid var(--line)}.c2 .ok i{background:linear-gradient(90deg,#4ade80 var(--w),transparent var(--w))}.c2 b{text-align:right;white-space:nowrap;font-size:.92rem}.c2 .so{grid-template-columns:0 1fr}.c2 em{font-style:normal;font-weight:700}
 .c3 p{display:flex;justify-content:space-between;gap:12px;align-items:center}.c3 b{text-align:right}.c3 .am{border-color:var(--amb)}
 .jeitos-l>*,.jeito-l>*{min-width:0}@media(max-width:430px){.c1,.c2,.c3{padding:12px 4px}.c1 p,.c3 p{padding:9px 10px;font-size:.92rem}.c2 p{grid-template-columns:78px 1fr 76px;font-size:.88rem}}
 .questao .q-img{max-width:620px;margin:18px 0}
@@ -302,9 +303,7 @@
   <span class="marca">
     <a class="logo" href="#top">⚖️ ¿Vale la pena la IA local?</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">Las 4 cuentas</a><a href="#importantes">Cuestiones</a><a href="#kit">Qué incluye</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -322,7 +321,7 @@
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
-<a class="btn ghost" href="https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=es/">Hacer la cuenta en el navegador</a>
+<a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=es/">Hacer la cuenta en el navegador</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis. La calculadora se abre en el navegador, sin instalar nada.</span></li>
@@ -546,7 +545,7 @@
 </ul>
 </div>
 </div>
-<p class="analogia"><b>Como en el día a día:</b> una caja fuerte en casa no da intereses. La compras por la seguridad. Para saber si un modelo cabe en tu computadora, mira también <a href="https://inematds.github.io/ia-no-bolso/guia/es/" target="_blank" rel="noopener">IA no bolso</a>.</p>
+<p class="analogia"><b>Como en el día a día:</b> una caja fuerte en casa no da intereses. La compras por la seguridad. Para saber si un modelo cabe en tu computadora, mira también <a href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/es/" target="_blank" rel="noopener">IA no bolso</a>.</p>
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>2</span>¿Por qué mi número puede salir diferente?</h3>
@@ -600,7 +599,7 @@
 </tbody>
 </table>
 </div>
-<p class="sub" style="margin-top:14px">¿Quieres la cuenta con tus horas? La <a href="https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=es/">calculadora</a> ya incluye el alquiler y el Mac Studio.</p>
+<p class="sub" style="margin-top:14px">¿Quieres la cuenta con tus horas? La <a href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=es/">calculadora</a> ya incluye el alquiler y el Mac Studio.</p>
 <p class="analogia"><b>Como en el día a día:</b> con los US$&nbsp;6.900 de la tarjeta, alquilas una igual por casi 5 mil horas. Son más de 6 años usándola 2 horas al día. Pero si la dejas encendida todo el mes, pagas cerca de US$&nbsp;1.000.</p>
 <p class="mut" style="margin-top:14px">Al alquilar, tu texto y tus archivos van al servidor de la empresa. Si el documento es confidencial, lee antes sus reglas.</p>
 </div>
@@ -676,7 +675,7 @@
 <div class="bloco">
 <h3>Y lo que viene con él</h3>
 <ul class="lista sim">
-<li><div><strong><a href="https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=es/">Calculadora en el navegador</a></strong><span>el mismo cálculo, en portugués, inglés y español, sin instalar nada.</span></div></li>
+<li><div><strong><a href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=es/">Calculadora en el navegador</a></strong><span>el mismo cálculo, en portugués, inglés y español, sin instalar nada.</span></div></li>
 <li><div><strong>Tabla de precios y puntajes</strong><span>cuatro modelos, cinco máquinas y el alquiler por hora, con la fuente y la fecha.</span></div></li>
 <li><div><strong>Dos ejemplos listos</strong><span>uso individual y equipo con agentes.</span></div></li>
 <li><div><strong>Playbook</strong><span>el paso a paso para armar todo desde cero y actualizar los números.</span></div></li>
@@ -694,7 +693,7 @@
 <p class="kicker">En la práctica</p>
 <h2>Haz tus cuentas hoy</h2>
 <ol class="tres">
-<li><p>¿Tienes prisa? Abre la <a href="https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=es/">calculadora</a> y toca uno de los dos ejemplos.</p></li>
+<li><p>¿Tienes prisa? Abre la <a href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=es/">calculadora</a> y toca uno de los dos ejemplos.</p></li>
 <li><p>Para usar tus números con ayuda, abre Claude Code o Codex, que son IA que ejecutan programas en tu computadora, y pega la instrucción de abajo.</p></li>
 <li><p>Lee la respuesta y elige: comprar, cambiar de modelo, combinar o seguir como estás.</p></li>
 </ol>
@@ -704,13 +703,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/ia-local-vale-a-pena (README y vale.py). Explícame en lenguaje sencillo qué calcula y qué no mide. No instales nada todavía. Después de que yo diga que sí: 1) descarga el kit en una carpeta mía y ejecuta las pruebas; 2) pregúntame cuánto uso la IA al mes, cuánto de eso es texto repetido y qué máquina pienso comprar, una pregunta a la vez; 3) ejecuta vale.py con mis números y el precio de mi tienda; 4) muéstrame los cuatro caminos: comprar, usar el modelo abierto por internet, mezclar con el Opus 5.6 y alquilar una tarjeta por hora; 5) dime cuáles de mis tareas pueden pasar al modelo barato y cómo probar la calidad antes; 6) dame una recomendación con el motivo. No compres, no te suscribas y no contrates nada por mí.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena (README y vale.py). Explícame en lenguaje sencillo qué calcula y qué no mide. No instales nada todavía. Después de que yo diga que sí: 1) descarga el kit en una carpeta mía y ejecuta las pruebas; 2) pregúntame cuánto uso la IA al mes, cuánto de eso es texto repetido y qué máquina pienso comprar, una pregunta a la vez; 3) ejecuta vale.py con mis números y el precio de mi tienda; 4) muéstrame los cuatro caminos: comprar, usar el modelo abierto por internet, mezclar con el Opus 5.6 y alquilar una tarjeta por hora; 5) dime cuáles de mis tareas pueden pasar al modelo barato y cómo probar la calidad antes; 6) dame una recomendación con el motivo. No compres, no te suscribas y no contrates nada por mí.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres usarla, sin instalar nada?</h3><p class="mut">La <a href="https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=es/">calculadora</a> funciona en el navegador y en el celular.</p></div>
-<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: tu IA lo descarga y lo ejecuta. El repositorio, la carpeta pública del kit, es <a href="https://github.com/inematds/ia-local-vale-a-pena" target="_blank" rel="noopener">github.com/inematds/ia-local-vale-a-pena</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos están en el manual técnico, el <a href="https://github.com/inematds/ia-local-vale-a-pena/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, sigue el <a href="https://github.com/inematds/ia-local-vale-a-pena/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>¿Solo quieres usarla, sin instalar nada?</h3><p class="mut">La <a href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=es/">calculadora</a> funciona en el navegador y en el celular.</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: tu IA lo descarga y lo ejecuta. El repositorio, la carpeta pública del kit, es <a href="https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos están en el manual técnico, el <a href="https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, sigue el <a href="https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -753,7 +752,7 @@
 <h2>Preguntas antes de empezar</h2>
 <div class="faq">
 <details><summary>¿Necesito saber programar?</summary><p>No. La calculadora se abre en el navegador. En el kit, pegas la instrucción y tu IA hace el resto.</p></details>
-<details><summary>¿Cómo sé cuántos tokens uso?</summary><p>Si pagas por uso, lo ves en el panel de la empresa. En Claude Code, tu IA puede sumar el historial que queda en tu computadora. El kit <a href="https://inematds.github.io/custo-por-resultado/guia/es/" target="_blank" rel="noopener">Costo por resultado</a> hace eso.</p></details>
+<details><summary>¿Cómo sé cuántos tokens uso?</summary><p>Si pagas por uso, lo ves en el panel de la empresa. En Claude Code, tu IA puede sumar el historial que queda en tu computadora. El kit <a href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/es/" target="_blank" rel="noopener">Costo por resultado</a> hace eso.</p></details>
 <details><summary>Tengo un plan mensual. ¿Esta cuenta me sirve?</summary><p>En parte. El plan tiene precio fijo y límite de uso, y la cuenta por token no se aplica directamente. Lo más simple es dividir el precio de la máquina entre tu mensualidad. La duda 3, más arriba, ya trae esa cuenta para los tres planes de Claude.</p></details>
 <details><summary>Ya tengo una computadora potente. ¿Y ahora?</summary><p>Genial: usa lo que tienes para la parte fácil, sin comprar nada. Guarda Opus para lo que necesita calidad.</p></details>
 <details><summary>¿Es seguro usar DeepSeek por internet?</summary><p>Tu texto va a los servidores de la empresa. Lee sus reglas y no envíes documentos confidenciales. Para ese caso, la máquina propia tiene sentido.</p></details>
@@ -767,18 +766,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>¿Qué tarea tuya no necesita el modelo más caro?</h2>
-<p>La guía, la calculadora y el kit ¿Vale la pena la IA local? son gratis en inema.club, directo en internet.</p>
-<div class="cta"><a class="btn" href="https://inematds.github.io/ia-local-vale-a-pena/calculadora/?l=es/">Hacer la cuenta ahora</a></div>
-<p class="tresv"><a href="#jeitos">Entender las 4 cuentas</a> <span>·</span> <a href="https://github.com/inematds/ia-local-vale-a-pena/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (playbook)</a> <span>·</span> <a href="https://github.com/inematds/ia-local-vale-a-pena" target="_blank" rel="noopener">El kit en GitHub</a></p>
+<p>La guía, la calculadora y el kit ¿Vale la pena la IA local? son gratis en arckhe, directo en internet.</p>
+<div class="cta"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/?l=es/">Hacer la cuenta ahora</a></div>
+<p class="tresv"><a href="#jeitos">Entender las 4 cuentas</a> <span>·</span> <a href="https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (playbook)</a> <span>·</span> <a href="https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>¿Vale la pena la IA local? · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/ia-local-vale-a-pena" target="_blank" rel="noopener">GitHub</a>
+    <span>¿Vale la pena la IA local? · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

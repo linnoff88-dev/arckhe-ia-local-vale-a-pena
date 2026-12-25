@@ -1,6 +1,6 @@
 # IA Local Vale a Pena?
 
-[![IA Local Vale a Pena? A conta antes de comprar a máquina](guia/assets/banner.jpg)](https://inematds.github.io/ia-local-vale-a-pena/guia/)
+[![IA Local Vale a Pena? A conta antes de comprar a máquina](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ Você paga IA todo mês e pensa em comprar uma máquina para rodar um modelo em 
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/ia-local-vale-a-pena/guia/** · Calculadora no navegador: **https://inematds.github.io/ia-local-vale-a-pena/calculadora/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/guia/** · Calculadora no navegador: **https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 
 ## Peça para a sua IA fazer com você
 
 ```
-Leia o repositório https://github.com/inematds/ia-local-vale-a-pena (README e vale.py).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena (README e vale.py).
 Me explique em linguagem simples o que ele calcula e o que ele não mede. Não instale nada ainda.
 Depois do meu sim:
 1. Baixe o kit numa pasta minha e rode os testes.
@@ -47,7 +47,7 @@ Este kit serve para você decidir se vale comprar uma máquina para IA, antes de
 
 **E o que vem junto:**
 
-- **[Calculadora no navegador](https://inematds.github.io/ia-local-vale-a-pena/calculadora/)**: a mesma conta, em português, inglês e espanhol.
+- **[Calculadora no navegador](https://linnoff88-dev.github.io/arckhe-ia-local-vale-a-pena/calculadora/)**: a mesma conta, em português, inglês e espanhol.
 - **[Tabela de preços e notas](dados/precos.json)**: quatro modelos, cinco máquinas e o aluguel por hora, com a fonte e a data.
 - **Dois exemplos prontos**: `--perfil sozinho` e `--perfil equipe`.
 - **[Playbook](PLAYBOOK.md)**: o passo a passo para montar tudo do zero e atualizar os números.
@@ -60,7 +60,7 @@ Este kit serve para você decidir se vale comprar uma máquina para IA, antes de
 Só a biblioteca padrão do Python 3.9+. Não usa a internet, não baixa modelo e não chama IA. Testado em Linux com Python 3.12 (24/12/2026); macOS e Windows não foram testados.
 
 ```bash
-git clone https://github.com/inematds/ia-local-vale-a-pena
+git clone https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena
 cd ia-local-vale-a-pena
 python3 -m unittest discover -s testes -p 'teste_*.py'
 python3 vale.py --perfil equipe
@@ -109,9 +109,9 @@ Em 24/12/2026, sem testar máquinas nem modelos:
 
 ## Combina com
 
-- [custo-por-resultado](https://github.com/inematds/custo-por-resultado): descobrir quanto cada tarefa sua gasta no Claude Code.
-- [maestro-roteador](https://github.com/inematds/maestro-roteador): escolher o modelo certo para cada parte do trabalho.
-- [compare-sua-ia-local](https://github.com/inematds/compare-sua-ia-local): medir resposta, tempo e memória de modelos locais.
-- [ia-no-bolso](https://github.com/inematds/ia-no-bolso): IA sem internet no celular.
+- [custo-por-resultado](https://github.com/linnoff88-dev/arckhe-custo-por-resultado): descobrir quanto cada tarefa sua gasta no Claude Code.
+- [maestro-roteador](https://github.com/linnoff88-dev/arckhe-maestro-roteador): escolher o modelo certo para cada parte do trabalho.
+- [compare-sua-ia-local](https://github.com/linnoff88-dev/arckhe-compare-sua-ia-local): medir resposta, tempo e memória de modelos locais.
+- [ia-no-bolso](https://github.com/linnoff88-dev/arckhe-ia-no-bolso): IA sem internet no celular.
 
-Projeto educacional e gratuito do [INEMA.CLUB](https://inema.club). Licença no arquivo `LICENSE`.
+Projeto educacional e gratuito do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-ia-local-vale-a-pena). Licença no arquivo `LICENSE`.
